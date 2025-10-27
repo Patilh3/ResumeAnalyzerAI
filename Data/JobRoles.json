@@ -1,0 +1,10 @@
+[
+  {
+    "RoleName": "Full Stack Developer",
+    "RequiredSkills": [ "C#", ".NET", "Angular", "SQL", "HTML", "CSS", "JavaScript", "API" ]
+  },
+  {
+    "RoleName": "Data Analyst",
+    "RequiredSkills": [ "Python", "Excel", "PowerBI", "SQL", "Data Visualization" ]
+  }
+]
