@@ -1,0 +1,6 @@
+@ResumeAnalyzerAI_HostAddress = http://localhost:5266
+
+GET {{ResumeAnalyzerAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
